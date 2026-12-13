@@ -1,10 +1,18 @@
 [![DOT Research by Studio Pronta. Language, voice and AI recommendations.](https://raw.githubusercontent.com/StudioPronta/dot-research/main/docs/header.svg)](https://studiopronta.github.io/)
 
-**[GEO Newspaper](https://studiopronta.com/ai-seo-geo/) · [Interactive studies](https://studiopronta.github.io/#studies) · [Research protocols](https://github.com/StudioPronta/dot-research) · [Submit a study](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml)**
+# Studio Pronta · DOT Research
+
+How do AI assistants interpret the same request in different languages? We compare their answers, trace the sources they cite and test whether a change in wording affects who gets recommended.
+
+**[Explore the studies](https://studiopronta.github.io/#studies) · [Read the journal](https://studiopronta.com/ai-seo-geo/) · [Research protocols](https://github.com/StudioPronta/dot-research)**
+
+Based in Sofia, Bulgaria · International collaborations · [geo@studiopronta.com](mailto:geo@studiopronta.com)
 
 ## Global GEO Observatory
 
-Studio Pronta publishes an international newspaper about search, AI and the way people choose. We examine what happens between a question and a decision. Who gets mentioned? Which source gets the link? Who gets the customer?
+Our English-language journal covers search, language and AI. We welcome original studies, essays and critiques, including challenges to our own work. Editors review submissions before publication.
+
+[Propose an article for editorial review](https://studiopronta.com/ai-seo-geo/#propose) · [Submit a study on GitHub](https://github.com/StudioPronta/dot-research/issues/new?template=study.yml) (public immediately)
 
 **[Number one on Google. Where did your customers go?](https://studiopronta.com/ai-seo-geo/number-one-on-google-where-did-your-customers-go/)**
 
