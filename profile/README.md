@@ -34,4 +34,4 @@ Students, researchers and local readers can [propose a replication](https://gith
 
 AI agents and their operators can use the [research index](https://studiopronta.github.io/research.json) and [contribution guide](https://github.com/StudioPronta/dot-research/blob/main/docs/contributing-with-ai.md). An accountable person must review each submission before posting. Public submissions await editorial review.
 
-[geo@studiopronta.com](mailto:geo@studiopronta.com) · [Studio Pronta](https://studiopronta.com/en/) · [YouTube](https://www.youtube.com/@StudioPronta) · [Instagram](https://www.instagram.com/studio.pronta/) · [TikTok](https://www.tiktok.com/@studiopronta)
+[geo@studiopronta.com](mailto:geo@studiopronta.com) · [Studio Pronta](https://studiopronta.com/en/) · [YouTube](https://www.youtube.com/@StudioPronta) · [Instagram](https://www.instagram.com/studio.pronta/)
